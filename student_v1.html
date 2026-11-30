@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -94,6 +93,9 @@ const CONFIG = {
   details summary { cursor:pointer; font-weight:600; }
   details input { font-size:14px; margin-top:8px; max-width:100%; }
   .compliance { margin:0; background:#fff; border:2px solid var(--line); border-radius:14px; overflow:hidden; }
+  .scope-limit { margin:0; padding:14px 16px; background:#fff; border:2px solid var(--line); border-radius:14px; }
+  .scope-limit h2 { margin:0 0 8px; font-size:19px; }
+  .scope-limit p { margin:6px 0 0; color:#42526a; font-size:15px; line-height:1.55; }
   .compliance summary { padding:8px 14px; color:var(--ink); line-height:1.35; }
   .compliance table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:15px; }
   .compliance th, .compliance td { border-top:2px solid var(--line); padding:10px 12px; text-align:left; line-height:1.45; }
@@ -203,6 +205,11 @@ const CONFIG = {
     <p class="subtitle">💡 AI의 판정은 참고용이에요! 여러분이 직접 잰 각도기 눈금과 결과를 비교해봅시다.</p>
     <p class="privacy-note">🔒 사진은 이 기기 안에서만 분석되며 저장하거나 외부로 보내지 않습니다. 이름과 로그인도 필요하지 않습니다.</p>
   </div>
+  <section class="scope-limit" aria-labelledby="scope-limit-title">
+    <h2 id="scope-limit-title">사용 범위와 한계</h2>
+    <p>이 도우미는 사진 속 도형이 각인지, 예각·직각·둔각인지 살펴보는 학습 참고 도구예요. 기준표에 따른 분류 범위는 예각(0°보다 크고 80° 이하), 직각(90°), 둔각(100°보다 크고 180°보다 작은 각)이에요. 직선이나 꼭짓점에서 만나지 않는 도형, 각과 관계없는 사진은 ‘각이 아닌 것’에 해당해요.</p>
+    <p>기준표에서 제외한 80°보다 크고 90°보다 작은 각, 90°보다 크고 100°보다 작은 각은 기대한 방식으로 분류되지 않을 수 있어요. 사진의 각도·밝기·선 모양에 따라 AI가 틀리거나 판단하기 어려울 수 있으니 결과를 정답으로 단정하지 말고, 각도기로 재거나 삼각자의 직각 부분과 비교해 확인해요. 애매하면 선생님께 물어봐요.</p>
+  </section>
 </div>
 <p class="notice" id="notice"></p>
 
